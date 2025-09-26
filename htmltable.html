@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Section Table</title>
+<style>
+  table {
+    border-collapse: collapse;
+    width: 560px;           /* adjust as needed */
+  }
+  th, td {
+    border: 2px solid #000;
+    height: 60px;           /* row height similar to the sketch */
+    width: 120px;           /* column width; tweak to taste */
+    text-align: center;
+    vertical-align: middle;
+    font-family: system-ui, Arial, sans-serif;
+    font-size: 16px;
+  }
+
+  /* vertical left label */
+  .vertical {
+    writing-mode: vertical-rl;      /* make text vertical */
+    transform: rotate(180deg);      /* make it read bottom-to-top like the sketch */
+    /* optional: for legacy IE
+       -ms-writing-mode: tb-rl;
+    */
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th colspan="3">Section</th>
+    </tr>
+    <tr>
+      <th style="width:80px;"></th>
+      <th>A</th>
+      <th>B</th>
+      <th>C</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <!-- Adjust the number of rows below and match rowspan accordingly -->
+    <tr>
+      <td class="vertical" rowspan="4">Session</td>
+      <td>1</td><td>2</td><td>3</td>
+    </tr>
+    <tr>
+      <td>4</td><td>5</td><td>6</td>
+    </tr>
+    <tr>
+      <td>7</td><td>8</td><td>9</td>
+    </tr>
+    <tr>
+      <td>10</td><td>11</td><td>12</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
